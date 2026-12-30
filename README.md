@@ -45,11 +45,7 @@ please let us know, so we can know how large the interest is and possibly decide
 
 ## Contributing
 
-Contributions are generally welcome. If you intend to make larger changes please discuss them in an
-issue before PRing them to avoid duplicate work and architectural mismatches. If you have any
-questions or ideas you want to discuss please join us in
-[#flokicoin-rust](https://web.libera.chat/?channel=#flokicoin-rust) on
-[libera.chat](https://libera.chat).
+Contributions are generally welcome. Our community is on Nostr, and [the way in opens soon](https://docs.flokicoin.org/join).
 
 For more information please see `./CONTRIBUTING.md`.
 
